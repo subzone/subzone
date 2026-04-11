@@ -1,62 +1,81 @@
-﻿<div align="center">
-  <h1>Hi there, I'm Milenko! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"></h1>
-  <h3>🚀 Head of Cloud Architecture | DevOps Enthusiast | Tech Explorer</h3>
-  
-  <p>
-    <em>Building scalable, reliable, and secure cloud infrastructure.</em>
-  </p>
+<div align="center">
 
-  <a href="https://www.linkedin.com/in/subzone">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://twitter.com/milenkom81">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
-  </a>
+# Milenko Mitrovic
+
+### Head of Cloud Architecture · DevOps · AI Tooling
+
+<p>Designing and operating cloud-native infrastructure at scale — with a focus on automation, developer experience, and shipping AI-assisted tooling for engineering teams.</p>
+
+<a href="https://www.linkedin.com/in/subzone">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://twitter.com/milenkom81">
+  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
+</a>
+
 </div>
 
-<br />
+---
 
-## 👨‍💻 About Me
+## What I Do
 
-I am a passionate **DevOps Engineer** and **Head of Cloud Architecture** with a deep love for automation, cloud-native technologies, and building resilient systems.
+I lead cloud architecture and platform engineering — building the systems and tooling that let engineering teams move fast without breaking things.
 
-- 🔭 I’m currently working on **Cloud Infrastructure Optimization**
-- 🌱 I’m currently exploring **Advanced Kubernetes Patterns & AI in DevOps**
-- 💬 Ask me about **AWS, Azure, Docker, Kubernetes, Terraform, CI/CD**
-- ⚡ Fun fact: **I automate everything, even my coffee machine!**
+- **Cloud Architecture** — Multi-cloud infrastructure design on AWS, Azure, and GCP. Scalability, reliability, and cost-efficiency from the ground up.
+- **Platform & DevOps** — CI/CD pipelines, Infrastructure as Code, Kubernetes, and internal developer platforms that eliminate toil.
+- **AI-Augmented Tooling** — Open source Azure DevOps extensions that embed AI into the development lifecycle — from pull request review to infrastructure planning.
 
-<br />
+---
 
-## 🛠️ Tech Stack
+## Open Source: Azure DevOps Extensions
+
+> Production-grade pipeline extensions, published on the VS Marketplace and free to use.
+
+| Extension | What it does |
+| :--- | :--- |
+| **[AI PR Reviewer](https://subzone.github.io/ad-ai-pr-reviewer/)** | Runs Claude AI code review inside your ADO pipeline — structured feedback on bugs, security, performance, and style across every PR. Supports Anthropic, Azure AI Foundry, AWS Bedrock, and Google Vertex AI. Zero servers. Zero webhooks. [![Docs](https://img.shields.io/badge/Docs-555?style=flat-square)](https://subzone.github.io/ad-ai-pr-reviewer/) [![Marketplace](https://img.shields.io/badge/VS_Marketplace-0078D4?style=flat-square&logo=azure-devops&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=subzone.ai-pr-reviewer) |
+| **[ADO Terraform Agent](https://subzone.github.io/ado-tf-agent/)** | Full Terraform lifecycle in a single pipeline task — install, init, validate, plan, apply. Visual plan output with dependency graph, multi-cloud state backends (Azure, AWS, GCP), policy checks, and automatic PR comment integration. [![Docs](https://img.shields.io/badge/Docs-555?style=flat-square)](https://subzone.github.io/ado-tf-agent/) [![Marketplace](https://img.shields.io/badge/VS_Marketplace-0078D4?style=flat-square&logo=azure-devops&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=subzone.ado-tf-agent) |
+
+---
+
+## Tech Stack
 
 <div align="center">
 
-| **Cloud & DevOps** | **Languages** | **Tools & Frameworks** |
-|:---:|:---:|:---:|
-| ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Bash](https://img.shields.io/badge/Shell_Script-121011?style=flat-square&logo=gnu-bash&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white) |
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 </div>
 
-<br />
+---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=subzone&theme=tokyonight" height="180" alt="stats graph" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=subzone&theme=tokyonight" height="180" alt="languages graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=subzone&theme=tokyonight" height="180" alt="stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=subzone&theme=tokyonight" height="180" alt="languages" />
 </div>
 
-<br />
+---
 
-## � Interesting Links
+## Projects
 
-| Website | Description | Status |
+| | Description | |
 | :--- | :--- | :--- |
-| **[ProMenu.click](https://promenu.click)** | The main website for ProMenu. | ![Live](https://img.shields.io/badge/Status-Live-success) |
-| **[Demo.ProMenu.click](https://demo.promenu.click)** | Try out the demo version of ProMenu. | ![Demo](https://img.shields.io/badge/Status-Demo-blue) |
+| **[ProMenu](https://promenu.click)** | Digital menu platform for restaurants and hospitality. | [![Live](https://img.shields.io/badge/Live-success?style=flat-square)](https://promenu.click) [![Demo](https://img.shields.io/badge/Demo-blue?style=flat-square)](https://demo.promenu.click) |
 
-<br />
+---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=subzone&label=Profile%20Views&color=0e75b6&style=flat" alt="subzone" />
+  <img src="https://komarev.com/ghpvc/?username=subzone&label=Profile+Views&color=0e75b6&style=flat" alt="profile views" />
 </div>
