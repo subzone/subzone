@@ -108,7 +108,7 @@ Head of Cloud Engineering at [HTEC Group](https://htecgroup.com) — leading pla
 
 <div align="center">
 
-**Open to senior engineering roles, consulting engagements, and architecture advisory.**
+**Always up for hard infrastructure problems, architecture discussions, and building things worth shipping.**
 
 [LinkedIn](https://www.linkedin.com/in/subzone) &nbsp;·&nbsp; [GitHub](https://github.com/subzone)
 
