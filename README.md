@@ -4,7 +4,7 @@
 
 ### Head of Cloud Infrastructure · HTEC Group
 
-<p>16+ years building and leading cloud infrastructure across AWS, Azure and GCP.<br/>
+<p>18+ years building and leading cloud infrastructure across AWS, Azure and GCP.<br/>
 Belgrade, Serbia &nbsp;·&nbsp; Available Globally</p>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subzone)
@@ -16,7 +16,7 @@ Belgrade, Serbia &nbsp;·&nbsp; Available Globally</p>
 
 <div align="center">
 
-| 16+ | 35% | ~$1M | 7 |
+| 18+ | 35% | ~$1M | 7 |
 |:---:|:---:|:---:|:---:|
 | Years in IT | Peak cost reduction | Annual infra owned | Peak team size |
 
