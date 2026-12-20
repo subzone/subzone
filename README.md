@@ -2,9 +2,9 @@
 
 # Milenko Mitrović
 
-### Head of Cloud Engineering · HTEC Group
+### Head of Cloud Infrastructure · HTEC Group
 
-<p>16+ years building and leading cloud infrastructure across AWS and Azure.<br/>
+<p>16+ years building and leading cloud infrastructure across AWS, Azure and GCP.<br/>
 Belgrade, Serbia &nbsp;·&nbsp; Available Globally</p>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subzone)
@@ -26,7 +26,7 @@ Belgrade, Serbia &nbsp;·&nbsp; Available Globally</p>
 
 ## What I Do
 
-Head of Cloud Engineering at [HTEC Group](https://htecgroup.com) — leading platform engineering teams, owning infrastructure architecture across multi-cloud environments, and building AI-assisted tooling that ships to production.
+Head of Cloud Infrastructure at [HTEC Group](https://htecgroup.com) — leading platform engineering teams, owning infrastructure architecture across multi-cloud environments, and building AI-assisted tooling that ships to production.
 
 - **Cloud Architecture** — Multi-cloud infrastructure on AWS and Azure grounded in the Well-Architected Framework. FinOps practitioner with a track record of up to 35% cost reduction against ~$1M annual baselines via rightsizing, reserved capacity, and architectural optimization.
 - **Platform & DevOps** — GitOps-first delivery with Terraform, Argo CD, and Kubernetes (EKS, AKS). CI/CD pipelines with SAST/DAST and supply-chain hygiene built in.
@@ -37,13 +37,33 @@ Head of Cloud Engineering at [HTEC Group](https://htecgroup.com) — leading pla
 
 ## Open Source
 
-> Three production-grade tools published on the VS Marketplace and GitHub Marketplace — free to use, MIT licensed.
+> Production-grade tools published on the VS Marketplace and GitHub Marketplace — free to use, MIT licensed.
 
 | Tool | What it does | Links |
 | :--- | :--- | :--- |
 | **AI PR Reviewer** | Claude AI code review inside your ADO pipeline. Structured feedback on bugs, security, performance, and style across every PR. Supports Anthropic, Azure AI Foundry, AWS Bedrock, and Google Vertex AI. No servers, no webhooks — one YAML task. | [![Docs](https://img.shields.io/badge/Docs-555?style=flat-square)](https://subzone.github.io/ad-ai-pr-reviewer/) [![VS Marketplace](https://img.shields.io/badge/VS_Marketplace-0078D4?style=flat-square&logo=azure-devops&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=subzone.ai-pr-reviewer) [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/subzone/ad-ai-pr-reviewer) |
 | **ADO Terraform Agent** | Full Terraform lifecycle in a single pipeline task — install, init, validate, plan, apply. Visual plan output with dependency graph, multi-cloud state backends (Azure, AWS, GCP), policy checks, and automatic PR comment integration. | [![Docs](https://img.shields.io/badge/Docs-555?style=flat-square)](https://subzone.github.io/ado-tf-agent/) [![VS Marketplace](https://img.shields.io/badge/VS_Marketplace-0078D4?style=flat-square&logo=azure-devops&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=subzone.ado-tf-agent) [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/subzone/ado-tf-agent) |
+| **Terraform Drift** | Detects drift between Terraform config and live state inside ADO pipelines. Auto-reconciliation or manual approval, Terraform and OpenTofu, Azure / AWS / GCP. | [![VS Marketplace](https://img.shields.io/badge/VS_Marketplace-0078D4?style=flat-square&logo=azure-devops&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=subzone.terraform-drift) |
 | **AI SSDLC Security Suite** | GitHub Action combining SAST (Semgrep), secret detection (Gitleaks), SCA (Trivy), IaC scanning (Checkov), STRIDE threat modeling, and AI-powered triage — one step replacing five separate tool integrations. Reduces alert noise and generates contextual fix suggestions per finding. | [![GH Marketplace](https://img.shields.io/badge/GH_Marketplace-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/marketplace/actions/ai-ssdlc-security-suite) [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/subzone/ssdlc-action) |
+
+### More open source
+
+| Project | What it does | Links |
+| :--- | :--- | :--- |
+| **Knowledge Master** | Local-first knowledge graph for developers — graph-native RAG, static analysis across 7 languages, blast radius analysis, MCP server for AI agents. On PyPI. | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/subzone/knowledge-master) |
+| **AgentCTL** | Markdown-defined AI agent CLI for code, infra and automation. Single 8 MB Go binary, multiple providers, no SDK dependencies. | [![Docs](https://img.shields.io/badge/Docs-555?style=flat-square)](https://subzone.github.io/Agentctl/) [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/subzone/Agentctl) |
+| **Balkan DevOps Agents** | 10 GitHub Copilot Chat agents with Balkan DevOps personas — cleanup, FinOps, secret hunting, architecture review, incident analysis. VS Code Marketplace. | [![Docs](https://img.shields.io/badge/Docs-555?style=flat-square)](https://subzone.github.io/balkan-devops-agent/) |
+| **MS 365 MCP Server** | MCP server for Microsoft 365 — 200+ tools across Outlook, Calendar, OneDrive, Teams and SharePoint via Microsoft Graph. | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/subzone/ms-365-mcp) |
+| **AI Workstation Bootstrap** | Local-first AI coding workstation setup via Intune/MDM — Ollama, Docker, VS Code and AI tools in one deployment. | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/subzone/ai-workstation-bootstrap) |
+
+---
+
+## Speaking & Certifications
+
+- **DSC Europe 2026** (Belgrade) — Sizing and architecting local Kubernetes inference for Sovereign AI
+- **Vision Days 2025** (Mostar) — IT Security & DevOps track · [visiondays.ba](https://visiondays.ba/)
+- **CodeCamp Festival 2024** — DevOps and cloud platform engineering · [speaker page](https://codecamp.ro/speakers/milenko-mitrovic/)
+- **Claude Certified Architect – Foundations** (Anthropic, 2026)
 
 ---
 
